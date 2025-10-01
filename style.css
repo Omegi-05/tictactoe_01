@@ -1,0 +1,93 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  background-color: antiquewhite;
+  color: hotpink;
+
+  text-align: center;
+}
+.container {
+  height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.game {
+  height: 60vmin;
+  width: 60vmin;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5vmin;
+  justify-content: center;
+}
+.box {
+  height: 18vmin;
+  width: 18vmin;
+  border-radius: 1rem;
+  border: none;
+  box-shadow: 0 0 1rem rgb(255, 255, 255);
+  font-size: 8vmin;
+  color: red;
+  background-color: rgb(255, 194, 194);
+}
+#reset {
+  padding: 1rem;
+  font-size: 1.25rem;
+  background: rgb(255, 172, 172);
+  color: white;
+  border-radius: 1rem;
+  border: none;
+  font: 1.2rem "Fira Sans", sans-serif;
+  font-weight: bold;
+  text-decoration: none;
+  margin-bottom: 50px;
+}
+
+#reset:hover {
+  background-color: rgb(255, 211, 211);
+  transition: all 0.5s;
+  color: rgb(255, 138, 138);
+}
+.box:hover {
+  background-color: rgb(255, 172, 172);
+  transition: all 0.6s;
+}
+#new-btn {
+  padding: 1rem;
+  font-size: 1.25rem;
+  background: rgb(255, 138, 138);
+  color: white;
+  border-radius: 1rem;
+  border: none;
+  font: 1.2rem "Fira Sans", sans-serif;
+  font-weight: bold;
+  text-decoration: none;
+  margin-top: 30px;
+}
+
+#new-btn:hover {
+  background-color: rgb(255, 211, 211);
+  transition: all 0.5s;
+}
+#msg {
+  font-size: 8vmin;
+  font: 3.5rem "Fira Sans", sans-serif;
+  font-weight: bold;
+  text-decoration: none;
+  color: rgb(255, 171, 171);
+}
+.msg-container {
+  height: 30vmin;
+}
+.hide {
+  display: none;
+}
+
+#texte2 {
+  font: 3.5rem "Fira Sans", sans-serif;
+  font-weight: bold;
+  text-decoration: none;
+  color: rgb(255, 138, 138);
+}
